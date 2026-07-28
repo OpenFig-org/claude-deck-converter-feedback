@@ -29,7 +29,7 @@ body:
     id: deck-file
     attributes:
       label: Attach the .deck file that failed to convert
-      description: Drag and drop your .deck file below. GitHub only allows attachments up to 25 MB. If your file is larger, please upload it to a file-sharing service such as Google Drive, Dropbox, or WeTransfer, and paste a shareable link here instead.
+      description: Drag and drop your .deck file below. GitHub only allows attachments up to 25 MB. If your file is larger, please compress it into a .zip first. If it is still too big after compressing, please extract just the slide(s) that fail to convert and upload those instead.
       placeholder: Drop your file here, or paste a link to it.
     validations:
       required: true
