@@ -1,0 +1,42 @@
+name: Deck Conversion Bug Report
+description: Report an issue converting a .deck file with the Claude Design-to-Figma converter
+title: "[Deck Conversion Bug]: "
+labels: ["bug", "deck-conversion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue with the Claude Design-to-Figma .deck converter! Please fill out the details below.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Describe what happened
+      description: A clear description of the issue you ran into.
+      placeholder: Tell us what happened...
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce this issue?
+      placeholder: |
+        1. First step
+        2. Second step
+    validations:
+      required: false
+  - type: textarea
+    id: deck-file
+    attributes:
+      label: Attach the .deck file that failed to convert
+      description: Drag and drop your .deck file below. GitHub only allows attachments up to 25 MB. If your file is larger, please upload it to a file-sharing service such as Google Drive, Dropbox, or WeTransfer, and paste a shareable link here instead.
+      placeholder: Drop your file here, or paste a link to it.
+    validations:
+      required: true
+  - type: textarea
+    id: error-logs
+    attributes:
+      label: Error message or logs, if any
+      render: shell
+    validations:
+      required: false
